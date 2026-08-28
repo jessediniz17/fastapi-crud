@@ -34,8 +34,8 @@ O projeto foi desenvolvido com foco em boas práticas de desenvolvimento de APIs
                     ┌─────────────────────┐
                     │      FastAPI        │
                     │                     │
-                    │  Routes / Schemas  │
-                    │  CRUD / Validation │
+                    │  Routes / Schemas   │
+                    │  CRUD / Validation  │
                     └──────────┬──────────┘
                                │
                                ▼
