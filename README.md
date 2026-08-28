@@ -387,17 +387,6 @@ O arquivo `.env` não deve ser versionado no Git.
 
 Este projeto faz parte de um portfólio voltado para **Engenharia de IA**, com o objetivo de consolidar fundamentos de desenvolvimento backend e infraestrutura necessários para aplicações modernas de inteligência artificial.
 
-A arquitetura e as tecnologias utilizadas fornecem uma base para projetos futuros envolvendo:
-
-* Machine Learning APIs
-* LLMs
-* RAG
-* Agentes de IA
-* LangChain
-* LangGraph
-* Vector Databases
-* Pipelines de dados
-
 ---
 
 ## 👨‍💻 Projeto
